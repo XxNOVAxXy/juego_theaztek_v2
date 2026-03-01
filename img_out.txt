@@ -1,0 +1,4 @@
+assets/images/boton_verde.png: size=(788, 317), bbox=(255, 105, 533, 213)
+assets/images/boton-azul.png: size=(788, 317), bbox=(189, 91, 558, 218)
+assets/images/boton_morado.png: size=(788, 317), bbox=(260, 106, 528, 211)
+assets/images/boton-rojo.png: size=(788, 317), bbox=(280, 104, 509, 196)
